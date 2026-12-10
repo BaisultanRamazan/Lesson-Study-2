@@ -198,6 +198,9 @@
   box-sizing: border-box;
   word-wrap: break-word;
   overflow-wrap: break-word;
+  flex-shrink: 0;       /* запрещает flex-родителю сжимать лист по высоте */
+  height: fit-content;  /* заставляет фон строго обтягивать весь контент */
+  display: block;
 }
 
 .a4-sheet p {

@@ -38,7 +38,7 @@ export class DocumentRedactorComponent implements OnInit, OnDestroy {
   @ViewChild('subSheet') subSheet!: ElementRef<HTMLDivElement>;
 
   // URL n8n вебхука
-  private aiWebhookUrl = 'https://n8n.lessonstudy.asia/webhook/redactor-ai';
+  private aiWebhookUrl = 'https://ramazan67.app.n8n.cloud/webhook/redactor-ai';
 
   researchId = signal<string | null>(null);
   researchTitle = signal<string>('Загрузка документа...');
